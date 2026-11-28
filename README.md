@@ -154,7 +154,7 @@ Let's cache some files locally and create a system service to automatically rein
 
 First download the required packages (with missing dependencies) from debian into a persisted folder. These are the resources if you wish to pull the latest download links. Make sure to get the `arm64` package.
 
-As of Unifi OS 6.0.X you'll need to use trixie dep instead of bullseye:
+As of Unifi OS 6.0.X Debian was upgraded from bullseye (12) to trixie (13), so you'll need to use trixie depo:
 - https://packages.debian.org/trixie/arm64/wpasupplicant/download
 - https://packages.debian.org/trixie/arm64/libpcsclite1/download
 
