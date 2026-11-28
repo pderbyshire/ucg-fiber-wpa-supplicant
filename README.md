@@ -74,10 +74,6 @@ If you're spoofing the  MAC Address via the console, it should look like the bel
 
 Replace the mac address with your gateway's address, found in the `wpa_supplicant.conf` file.
 
-Set the permissions:
-```
-> sudo chmod 755 /etc/network/if-up.d/changemac
-```
 Reboot the UCG Fiber for the mac address to take affect, or try running this (with your mac address swapped in at the end):
 ```
 > ip link set dev "$IFACE" address XX:XX:XX:XX:XX:XX
